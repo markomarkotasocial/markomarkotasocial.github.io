@@ -80,6 +80,82 @@
       <div class="space-y-8">
         <div class="border border-gray-200 rounded-lg overflow-hidden">
           <div class="bg-ink text-white px-8 py-10">
+            <h3 class="text-2xl font-bold">Backstore</h3>
+            <p class="text-gray-300 mt-2">Multi-tenant inventory and accounting SaaS</p>
+          </div>
+          <div class="px-8 py-8">
+            <p class="text-gray-700 leading-relaxed mb-6">
+              Backend architecture, business logic and integration points for a multi-tenant SaaS inventory and accounting platform used daily by 500+ active business clients. Led backend development from the ground up over 5+ years, built with C#, .NET, EF Core and MS SQL, with Azure Functions and WebJobs for background processing.
+            </p>
+            <ul class="grid sm:grid-cols-2 gap-3 text-gray-700">
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Multi-tenant architecture with per-tenant data isolation, security and high availability</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Inventory and stock: product movements, warehouse operations, valuations and reservations</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Structured product catalogue with custom attributes, barcode tracking and dynamic pricing</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Accounting: e-invoice processing and synchronization with national tax portals</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Sales contracts with automated scheduled (recurring) invoicing</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Integration layer: REST APIs and connectors for webshops, payment gateways and external accounting software</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-lg overflow-hidden">
+          <div class="bg-ink text-white px-8 py-10">
+            <h3 class="text-2xl font-bold">Backstore MCP Server</h3>
+            <p class="text-gray-300 mt-2">Model Context Protocol gateway exposing Backstore to LLM agents</p>
+          </div>
+          <div class="px-8 py-8">
+            <p class="text-gray-700 leading-relaxed mb-6">
+              A C#/.NET 8 Model Context Protocol server that gives LLM agents a single, unified gateway to the Backstore platform — around 40 tools spanning retail operations, accounting and payables, and company code lists across three separate backend APIs, behind one auth model. Built with the official MCP C# SDK as a strictly layered six-project solution and deployed to Azure App Service through GitHub Actions.
+            </p>
+            <ul class="grid sm:grid-cols-2 gap-3 text-gray-700">
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>One gateway over three backends: retail, accounting and code lists unified under ~40 MCP tools and one auth model, so the AI client never sees three separate APIs</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Dual transport from one codebase: stdio for local dev (Claude Desktop, Copilot), Streamable HTTP for Azure, with a fail-safe environment switch that cannot accidentally point at production</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Per-user auth over HTTP: no shared server-side credentials; each caller carries its own API key, read per request, with a 401 gate before the MCP pipeline</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Contract-first connectors: every response shape verified against live data before deserialization, with real API quirks modelled explicitly</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Reports aggregated in C#: group-by, period bucketing and measure summing guarded by regression tests, not raw passthrough</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Thin-tool pattern with CI/CD: tools validate, delegate and shape output; ~294 tests, and a red suite never reaches deploy</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-lg overflow-hidden">
+          <div class="bg-ink text-white px-8 py-10">
             <h3 class="text-2xl font-bold">Fabrizio App</h3>
             <p class="text-gray-300 mt-2">Cross-platform travel planning app</p>
           </div>
@@ -103,6 +179,66 @@
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
                 <span>GitHub Actions CI/CD</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-lg overflow-hidden">
+          <div class="bg-ink text-white px-8 py-10">
+            <h3 class="text-2xl font-bold">Travel Orders Platform</h3>
+            <p class="text-gray-300 mt-2">Employee travel orders and mileage for accounting offices</p>
+          </div>
+          <div class="px-8 py-8">
+            <p class="text-gray-700 leading-relaxed mb-6">
+              A cloud-based solution for creating, approving and archiving employee travel orders and LOCO (local mileage) drives, built for accounting offices and small companies in Croatia. It automates reimbursement and daily-allowance calculations and produces tax-compliant documentation, cutting manual paperwork. Built with .NET, MS SQL and REST APIs.
+            </p>
+            <ul class="grid sm:grid-cols-2 gap-3 text-gray-700">
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Create, approve and archive travel orders in a single workflow</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Automated mileage reimbursement and daily-allowance calculations</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>LOCO tracking of local drives for fair, compliant reimbursements</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Generates tax-compliant documentation for accountants</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border border-gray-200 rounded-lg overflow-hidden">
+          <div class="bg-ink text-white px-8 py-10">
+            <h3 class="text-2xl font-bold">Warranty Contracts Platform</h3>
+            <p class="text-gray-300 mt-2">High-volume warranty automation for an enterprise client</p>
+          </div>
+          <div class="px-8 py-8">
+            <p class="text-gray-700 leading-relaxed mb-6">
+              A dedicated backend that generates and manages thousands of warranty contracts each month for a large enterprise client, keeping the process fully automated and reliable even during promotional peaks. Built with .NET, Entity Framework and MS SQL.
+            </p>
+            <ul class="grid sm:grid-cols-2 gap-3 text-gray-700">
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Automated warranty generation from customer purchases and manufacturer promotions</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Promotion flows where end users register a product, generating a warranty and triggering an invoice</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Real-time warranty activation with email confirmations for transparency and compliance</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Connected to accounting and invoicing so records stay accurate without manual work</span>
               </li>
             </ul>
           </div>
@@ -151,20 +287,20 @@
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">C#</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Entity Framework Core</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure App Service</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure SQL Server</span>
+        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">SQL Server / Azure SQL</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure Functions</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure WebJobs</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Query / Index Optimization</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">JWT Authentication</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">REST APIs</span>
+        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Multi-tenant SaaS Architecture</span>
+        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Systems / Third-Party API Integration</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">GitHub Actions / CI-CD</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Client-Facing Support</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Node.js</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">TypeScript</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">LINE Messaging API</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Google Cloud Run</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Google Cloud Firestore</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">GCP Secret Manager</span>
+        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Google Cloud (Cloud Run, Firestore)</span>
+        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Model Context Protocol (MCP)</span>
         <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">LLM Integration (Anthropic / Vertex AI)</span>
       </div>
     </div>
