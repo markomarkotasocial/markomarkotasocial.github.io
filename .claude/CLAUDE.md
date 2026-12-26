@@ -28,28 +28,34 @@ Use this content exactly — do not invent or embellish beyond what's provided:
 
 **Hero**
 - Name: Marko Markota
-- Title: [npr. .NET / Azure Developer — 14 years of experience]
+- Title: Software Engineer
+- Subtitle: .NET / Azure · System Integrations · AI Tooling
+- No "X years of experience" claim (the CV does not state one)
 - CTA: link to contact section or LinkedIn
 
 **About**
-- 14 years in IT, focused on .NET, recently expanded into .NET MAUI
-- Experience across Azure (App Service, SQL Server, query/index optimization), client-facing support
-- Currently exploring GitHub AI agents / Claude Code in workflow
-- Remote-first, flexible with hours, project-driven mindset
+- .NET engineer experienced in turning messy business processes into software people can rely on; many features started as a client's request or complaint, taken from the first conversation to release and improved afterwards
+- Most recent work in SaaS, open to other kinds of projects, especially where AI can be put to practical use
+- Most implementation, testing and code review moved to AI agents (GitHub Copilot, Claude, custom skills), while Marko sets the direction and reviews the output
+- Remote, based in Bangkok (UTC+7), flexible hours to overlap with teams in Europe and the US
+- Languages: English (professional), Croatian (native), Thai (learning)
 
-The site shows six project cards in this order. Backstore, Travel Orders Platform, and Warranty Contracts Platform are drawn from Marko's portfolio documentation PDF (self-employed backend work); Backstore MCP Server is from Marko's own spec (Aug 2026). Use the wording below and do not invent metrics, clients, or features beyond it. Only Fabrizio App has a shown repo link ([LINK] placeholder); Backstore MCP Server has a private org repo (github.com/Backstore-Solutions/backstore-mcp, not linked on the site); the rest have none.
+The site has no work history or education section, by Marko's choice (Dec 2026); do not add one unless asked.
+
+The site shows six project cards in this order. Hero, About, Backstore, Fabrizio App and Skills were aligned with Marko's CV ("CV 2026" in Canva) in Dec 2026; projects missing from the CV stay on the site. Travel Orders Platform and Warranty Contracts Platform are drawn from Marko's portfolio documentation PDF (self-employed backend work), as are the Backstore details not in the CV; Backstore MCP Server is from Marko's own spec (Aug 2026), with its beta status from the CV. Use the wording below and do not invent metrics, clients, or features beyond it. Only Fabrizio App has a shown repo link ([LINK] placeholder); Backstore MCP Server has a private org repo (github.com/Backstore-Solutions/backstore-mcp, not linked on the site); the rest have none.
 
 **Project — Backstore**
-- Backend Architect & Lead Developer, 5+ years (ongoing)
-- Multi-tenant cloud SaaS for inventory and accounting, used daily by 500+ active business clients
-- Backend architecture, business logic and integration points led from the ground up
+- Software Engineer (independent contractor), 2019 – present
+- Multi-tenant inventory and accounting SaaS used by 500+ business clients: .NET APIs, WebJobs and Azure Functions, integrated with state services and webshops
 - Multi-tenant architecture: per-tenant data isolation, security, high availability
-- Inventory and stock: product movements, warehouse operations, valuations, reservations
-- Structured product catalogue: custom attributes, barcode tracking, dynamic pricing
-- Accounting: e-invoice processing, synchronization with national tax portals
+- Inventory and product catalogue: stock movements, warehouse operations, valuations, reservations, custom attributes, barcode tracking, dynamic pricing
+- Automated e-invoicing with FINA (Croatian Financial Agency): incoming invoices posted to accounting automatically, outgoing ones sent with tax fiscalization support
+- Shopify integration: syncs the product catalogue and turns Shopify invoices into invoices in Backstore's inventory system
+- Dedicated API server with API keys, plus Azure Storage Queues for heavily used operations; eliminated server congestion caused by one high-volume API client
+- Application Insights across all APIs, WebJobs and Azure Functions, linking errors and usage to users and companies
+- Unified CI/CD across all API repositories on GitHub, with production slot swaps that help avoid downtime
 - Sales contracts with automated scheduled (recurring) invoicing
-- Integration layer: REST APIs and connectors for webshops, payment gateways, external accounting software
-- Tech: C#, .NET, EF Core, MS SQL, Azure Functions, Azure WebJobs
+- Tech: C#, .NET, EF Core, MS SQL, Azure Functions, Azure WebJobs, Azure Storage Queues, Application Insights
 
 **Project — Backstore MCP Server**
 - Model Context Protocol server: a single unified gateway that lets LLM agents work with the Backstore platform
@@ -60,13 +66,16 @@ The site shows six project cards in this order. Backstore, Travel Orders Platfor
 - Reports aggregated in C# (group-by, period bucketing, measure summing) with regression tests, not raw passthrough
 - Thin-tool pattern: tools validate, delegate to a connector, shape the response; ~294 tests; GitHub Actions runs the full suite before publish + deploy to Azure App Service (DEV)
 - Tech: C#, .NET 8, official MCP C# SDK 2.2.0, ASP.NET Core 8 (Kestrel) for HTTP transport, MSTest; strictly layered six-project solution
-- Internal tool for Backstore Solutions; private org repo github.com/Backstore-Solutions/backstore-mcp (not linked on the site). MCP server done and auto-deploying to DEV; Bicep infra and production rollout still pending
+- Internal tool for Backstore Solutions; private org repo github.com/Backstore-Solutions/backstore-mcp (not linked on the site). MCP server done and auto-deploying to DEV, now in beta with trusted test users (shown on the site); Bicep infra and production rollout still pending as of the Aug 2026 spec
 
 **Featured Project — Fabrizio App**
-- Cross-platform travel planning app (.NET MAUI client + .NET 8 layered API)
-- Layered architecture: API / BLL / DAL / Repository / Shared (DTOs) / MAUI client
-- Azure App Service + Azure SQL Server, JWT authentication
-- GitHub Actions CI/CD
+- Mobile app for planning trips, built end to end from the .NET MAUI client to a .NET 8 API hosted on Azure
+- Users can create and filter trips, add destinations and see their current or next trip at a glance
+- Layered architecture (API / BLL / DAL / Repository / Shared DTOs / MAUI client) with clear boundaries, and shared contracts that keep the mobile app and API in sync
+- JWT sign-in and consistent error handling from business logic to the mobile app
+- Azure App Service + Azure SQL Server, automatic API deployment through GitHub Actions
+- Separate AI agents for backend and mobile work, coordinated by an orchestrator agent; new packages and database migrations always require Marko's approval
+- Status: core features complete as Phase 1; next is AI-assisted trip creation from booking documents
 - Link to GitHub repo: [LINK]
 
 **Project — Travel Orders Platform**
@@ -96,21 +105,16 @@ The site shows six project cards in this order. Backstore, Travel Orders Platfor
 - Human handover: "Talk to a person" quick reply button on every response; pauses the bot for that user and posts a notification to a Slack/Discord/generic webhook
 - No GitHub repo link provided
 
-**Skills** (trimmed to what the project cards actually back — dropped LINE Messaging API and GCP Secret Manager as too niche; merged the two GCP items; renamed "Azure SQL Server" to "SQL Server / Azure SQL"; added Multi-tenant SaaS Architecture and Systems / Third-Party API Integration from Backstore; added Model Context Protocol (MCP) from Backstore MCP Server)
-- .NET 8, .NET MAUI, C#
-- Entity Framework Core
-- Azure (App Service, Functions, WebJobs)
-- SQL Server / Azure SQL
-- Query / index optimization
-- JWT authentication, REST APIs
-- Multi-tenant SaaS architecture
-- Systems / third-party API integration
-- GitHub Actions / CI-CD
-- Client-facing support / communication
-- Node.js, TypeScript
-- Google Cloud (Cloud Run, Firestore)
-- Model Context Protocol (MCP)
-- LLM integration (Anthropic API / Vertex AI)
+**Skills** (grouped as in the CV; limited to what the CV or the project cards back. Node.js, Google Cloud and LLM integration are not in the CV but come from line-chatbot. LINE Messaging API and GCP Secret Manager are left out as too niche)
+- Backend: C#, .NET 8, ASP.NET Core, Entity Framework Core, LINQ, REST APIs, JWT authentication, multi-tenant SaaS architecture, systems / third-party API integration, Node.js
+- Data: SQL Server / Azure SQL, data modeling, query / index optimization
+- Cloud & DevOps: Azure App Service, Azure Functions, Azure WebJobs, Azure Storage Queues, Application Insights, Log Analytics, GitHub Actions / CI-CD, Google Cloud (Cloud Run, Firestore)
+- AI: Model Context Protocol (MCP), GitHub Copilot, Claude, agent workflows, LLM integration (Anthropic / Vertex AI)
+- Frontend & Mobile: TypeScript, JavaScript, .NET MAUI
+- Domain & Client Work: inventory, accounting, e-invoicing, e-commerce (Shopify), client-facing support
 
 **Contact**
-- [Email / LinkedIn / GitHub — po tvom izboru]
+- Email: markota@gmail.com (also in the CV) and markomarkotasocial@gmail.com — show both
+- LinkedIn: linkedin.com/in/marko-markota
+- GitHub: github.com/markomarkotasocial
+- Do not show the phone number from the CV

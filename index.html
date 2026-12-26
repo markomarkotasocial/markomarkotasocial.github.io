@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Marko Markota — .NET / Azure Developer</title>
+<title>Marko Markota — Software Engineer, .NET / Azure</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
   tailwind.config = {
@@ -52,7 +52,8 @@
   <section id="top" class="max-w-5xl mx-auto px-6 pt-20 pb-16 md:pt-28 md:pb-24">
     <p class="text-accent font-semibold tracking-wide uppercase text-sm mb-4">Hello, I'm</p>
     <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">Marko Markota</h1>
-    <p class="text-xl md:text-2xl text-gray-600 max-w-2xl mb-8">.NET / Azure Developer — 14 years of experience</p>
+    <p class="text-xl md:text-2xl font-semibold max-w-2xl mb-2">Software Engineer</p>
+    <p class="text-lg md:text-xl text-gray-600 max-w-2xl mb-8">.NET / Azure &middot; System Integrations &middot; AI Tooling</p>
     <div class="flex flex-wrap items-center gap-4">
       <a href="#contact" class="bg-accent text-white font-semibold px-6 py-3 rounded hover:bg-emerald-700 transition-colors">Get in touch</a>
       <a href="https://linkedin.com/in/marko-markota" target="_blank" rel="noopener" class="text-sm font-medium underline underline-offset-4 hover:text-accent transition-colors">or connect on LinkedIn</a>
@@ -64,10 +65,10 @@
     <div class="max-w-5xl mx-auto px-6 py-16 md:py-24">
       <h2 class="text-3xl font-bold text-accent mb-8">About</h2>
       <div class="max-w-3xl space-y-5 text-lg text-gray-700 leading-relaxed">
-        <p>14 years in IT, focused on .NET, and recently expanded into .NET MAUI for cross-platform development.</p>
-        <p>Broad experience across Azure — App Service, SQL Server, and query/index optimization — alongside direct client-facing support.</p>
-        <p>Currently exploring GitHub AI agents and Claude Code as part of my day-to-day workflow.</p>
-        <p>Remote-first, flexible with hours, and driven by the project at hand.</p>
+        <p>I'm a .NET engineer experienced in turning messy business processes into software people can rely on. Many of the features I've worked on started as a client's request or complaint. I take them from the first conversation to release, and stick around to make them better.</p>
+        <p>Most of my recent work has been in SaaS, but I'm open to other kinds of projects too, especially where AI can be put to practical use.</p>
+        <p>I've moved most of my implementation, testing and code review to AI agents (GitHub Copilot, Claude, custom skills), while I set the direction and review the output.</p>
+        <p>Remote, based in Bangkok (UTC+7), with flexible hours to overlap with teams in Europe and the US. English (professional), Croatian (native), Thai (learning).</p>
       </div>
     </div>
   </section>
@@ -85,7 +86,7 @@
           </div>
           <div class="px-8 py-8">
             <p class="text-gray-700 leading-relaxed mb-6">
-              Backend architecture, business logic and integration points for a multi-tenant SaaS inventory and accounting platform used daily by 500+ active business clients. Led backend development from the ground up over 5+ years, built with C#, .NET, EF Core and MS SQL, with Azure Functions and WebJobs for background processing.
+              A multi-tenant inventory and accounting SaaS used by 500+ business clients. I have worked on it since 2019, building .NET APIs, WebJobs and Azure Functions and integrating the platform with state services and webshops. Built with C#, .NET, EF Core and MS SQL.
             </p>
             <ul class="grid sm:grid-cols-2 gap-3 text-gray-700">
               <li class="flex items-start gap-2">
@@ -94,23 +95,31 @@
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
-                <span>Inventory and stock: product movements, warehouse operations, valuations and reservations</span>
+                <span>Inventory and product catalogue: stock movements, warehouse operations, valuations, reservations, custom attributes, barcode tracking and dynamic pricing</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
-                <span>Structured product catalogue with custom attributes, barcode tracking and dynamic pricing</span>
+                <span>Automated e-invoicing with FINA (Croatian Financial Agency): incoming invoices are posted to accounting automatically, outgoing ones are sent with tax fiscalization support</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
-                <span>Accounting: e-invoice processing and synchronization with national tax portals</span>
+                <span>Shopify integration that syncs the product catalogue and turns Shopify invoices into invoices in Backstore's inventory system</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Dedicated API server with API keys, plus Azure Storage Queues for heavily used operations, which eliminated server congestion caused by one high-volume API client</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Application Insights across all APIs, WebJobs and Azure Functions, linking errors and usage to users and companies</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-accent mt-1">&#9656;</span>
+                <span>Unified CI/CD across all API repositories on GitHub, with production slot swaps that help avoid downtime</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
                 <span>Sales contracts with automated scheduled (recurring) invoicing</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="text-accent mt-1">&#9656;</span>
-                <span>Integration layer: REST APIs and connectors for webshops, payment gateways and external accounting software</span>
               </li>
             </ul>
           </div>
@@ -123,7 +132,7 @@
           </div>
           <div class="px-8 py-8">
             <p class="text-gray-700 leading-relaxed mb-6">
-              A C#/.NET 8 Model Context Protocol server that gives LLM agents a single, unified gateway to the Backstore platform — around 40 tools spanning retail operations, accounting and payables, and company code lists across three separate backend APIs, behind one auth model. Built with the official MCP C# SDK as a strictly layered six-project solution and deployed to Azure App Service through GitHub Actions.
+              A C#/.NET 8 Model Context Protocol server that gives LLM agents a single, unified gateway to the Backstore platform — around 40 tools spanning retail operations, accounting and payables, and company code lists across three separate backend APIs, behind one auth model. Built with the official MCP C# SDK as a strictly layered six-project solution and deployed to Azure App Service through GitHub Actions. Now in beta with trusted test users.
             </p>
             <ul class="grid sm:grid-cols-2 gap-3 text-gray-700">
               <li class="flex items-start gap-2">
@@ -161,24 +170,24 @@
           </div>
           <div class="px-8 py-8">
             <p class="text-gray-700 leading-relaxed mb-6">
-              A cross-platform travel planning application built with a .NET MAUI client and a layered .NET 8 API.
+              A mobile app for planning trips, built end to end from the .NET MAUI client to a .NET 8 API hosted on Azure. Users can create and filter trips, add destinations and see their current or next trip at a glance. The core features are complete as Phase 1; AI-assisted trip creation from booking documents is next.
             </p>
             <ul class="grid sm:grid-cols-2 gap-3 text-gray-700">
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
-                <span>Layered architecture: API / BLL / DAL / Repository / Shared (DTOs) / MAUI client</span>
+                <span>Layered architecture with clear boundaries between the API, business logic and data access, and shared contracts that keep the mobile app and API in sync</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
-                <span>Azure App Service + Azure SQL Server</span>
+                <span>JWT sign-in and consistent error handling from business logic to the mobile app</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
-                <span>JWT authentication</span>
+                <span>Azure App Service + Azure SQL Server, with automatic API deployment through GitHub Actions</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="text-accent mt-1">&#9656;</span>
-                <span>GitHub Actions CI/CD</span>
+                <span>Separate AI agents for backend and mobile work, coordinated by an orchestrator agent; new packages and database migrations always require my approval</span>
               </li>
             </ul>
           </div>
@@ -281,27 +290,71 @@
   <section id="skills" class="border-t border-gray-100 bg-gray-50">
     <div class="max-w-5xl mx-auto px-6 py-16 md:py-24">
       <h2 class="text-3xl font-bold text-accent mb-8">Skills</h2>
-      <div class="flex flex-wrap gap-3">
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">.NET 8</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">.NET MAUI</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">C#</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Entity Framework Core</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure App Service</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">SQL Server / Azure SQL</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure Functions</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure WebJobs</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Query / Index Optimization</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">JWT Authentication</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">REST APIs</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Multi-tenant SaaS Architecture</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Systems / Third-Party API Integration</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">GitHub Actions / CI-CD</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Client-Facing Support</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Node.js</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">TypeScript</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Google Cloud (Cloud Run, Firestore)</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Model Context Protocol (MCP)</span>
-        <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">LLM Integration (Anthropic / Vertex AI)</span>
+      <div class="space-y-8">
+        <div class="grid md:grid-cols-4 gap-3 md:gap-6">
+          <h3 class="font-semibold md:pt-2">Backend</h3>
+          <div class="md:col-span-3 flex flex-wrap gap-3">
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">C#</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">.NET 8</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">ASP.NET Core</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Entity Framework Core</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">LINQ</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">REST APIs</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">JWT Authentication</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Multi-tenant SaaS Architecture</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Systems / Third-Party API Integration</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Node.js</span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-4 gap-3 md:gap-6">
+          <h3 class="font-semibold md:pt-2">Data</h3>
+          <div class="md:col-span-3 flex flex-wrap gap-3">
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">SQL Server / Azure SQL</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Data Modeling</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Query / Index Optimization</span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-4 gap-3 md:gap-6">
+          <h3 class="font-semibold md:pt-2">Cloud &amp; DevOps</h3>
+          <div class="md:col-span-3 flex flex-wrap gap-3">
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure App Service</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure Functions</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure WebJobs</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Azure Storage Queues</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Application Insights</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Log Analytics</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">GitHub Actions / CI-CD</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Google Cloud (Cloud Run, Firestore)</span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-4 gap-3 md:gap-6">
+          <h3 class="font-semibold md:pt-2">AI</h3>
+          <div class="md:col-span-3 flex flex-wrap gap-3">
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Model Context Protocol (MCP)</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">GitHub Copilot</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Claude</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Agent Workflows</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">LLM Integration (Anthropic / Vertex AI)</span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-4 gap-3 md:gap-6">
+          <h3 class="font-semibold md:pt-2">Frontend &amp; Mobile</h3>
+          <div class="md:col-span-3 flex flex-wrap gap-3">
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">TypeScript</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">JavaScript</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">.NET MAUI</span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-4 gap-3 md:gap-6">
+          <h3 class="font-semibold md:pt-2">Domain &amp; Client Work</h3>
+          <div class="md:col-span-3 flex flex-wrap gap-3">
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Inventory</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Accounting</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">E-Invoicing</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">E-Commerce (Shopify)</span>
+            <span class="bg-white border border-gray-200 rounded-full px-4 py-2 text-sm font-medium">Client-Facing Support</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -312,18 +365,22 @@
       <h2 class="text-3xl font-bold text-accent mb-4">Contact</h2>
       <p class="text-lg text-gray-600 mb-10">I am looking forward to your message.</p>
 
-      <div class="flex flex-col sm:flex-row gap-4">
-        <a href="mailto:markomarkotasocial@gmail.com" class="flex items-center gap-3 border border-gray-200 rounded-lg px-6 py-4 hover:border-accent hover:text-accent transition-colors">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M3 6h18a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V7a1 1 0 011-1z"/></svg>
-          <span class="font-medium">markomarkotasocial@gmail.com</span>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl">
+        <a href="mailto:markota@gmail.com" class="flex items-center gap-3 border border-gray-200 rounded-lg px-4 md:px-6 py-4 hover:border-accent hover:text-accent transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M3 6h18a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V7a1 1 0 011-1z"/></svg>
+          <span class="font-medium min-w-0 break-all">markota@gmail.com</span>
         </a>
-        <a href="https://linkedin.com/in/marko-markota" target="_blank" rel="noopener" class="flex items-center gap-3 border border-gray-200 rounded-lg px-6 py-4 hover:border-accent hover:text-accent transition-colors">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-          <span class="font-medium">linkedin.com/in/marko-markota</span>
+        <a href="mailto:markomarkotasocial@gmail.com" class="flex items-center gap-3 border border-gray-200 rounded-lg px-4 md:px-6 py-4 hover:border-accent hover:text-accent transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M3 6h18a1 1 0 011 1v10a1 1 0 01-1 1H3a1 1 0 01-1-1V7a1 1 0 011-1z"/></svg>
+          <span class="font-medium min-w-0 break-all">markomarkotasocial@gmail.com</span>
         </a>
-        <a href="https://github.com/markomarkotasocial" target="_blank" rel="noopener" class="flex items-center gap-3 border border-gray-200 rounded-lg px-6 py-4 hover:border-accent hover:text-accent transition-colors">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.61-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.27 2.75 1.05a9.3 9.3 0 015 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
-          <span class="font-medium">github.com/markomarkotasocial</span>
+        <a href="https://linkedin.com/in/marko-markota" target="_blank" rel="noopener" class="flex items-center gap-3 border border-gray-200 rounded-lg px-4 md:px-6 py-4 hover:border-accent hover:text-accent transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          <span class="font-medium min-w-0 break-all">linkedin.com/in/marko-markota</span>
+        </a>
+        <a href="https://github.com/markomarkotasocial" target="_blank" rel="noopener" class="flex items-center gap-3 border border-gray-200 rounded-lg px-4 md:px-6 py-4 hover:border-accent hover:text-accent transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.61-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.27 2.75 1.05a9.3 9.3 0 015 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
+          <span class="font-medium min-w-0 break-all">github.com/markomarkotasocial</span>
         </a>
       </div>
     </div>
