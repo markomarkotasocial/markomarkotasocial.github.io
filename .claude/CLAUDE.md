@@ -34,9 +34,11 @@ Use this content exactly — do not invent or embellish beyond what's provided:
 - CTA: link to contact section or LinkedIn
 
 **About**
-- .NET engineer experienced in turning messy business processes into software people can rely on; many features started as a client's request or complaint, taken from the first conversation to release and improved afterwards
+- The first three paragraphs are Marko's own wording (Dec 2026); keep them verbatim:
+  - "I'm a .NET and Azure engineer experienced in turning messy business processes into software people can rely on. As an independent contractor, I make most of the backend decisions on an inventory and accounting SaaS used by 500+ business clients."
+  - "Many of the features I've worked on started as a client's request or complaint. I take them from the first conversation to release, and stick around to make them better. Along the way, I've built integrations with webshops, e-invoicing and government services, and most recently an MCP server that lets AI agents work with the platform."
+  - "AI agents are also part of how I work: they handle most of the implementation, testing and code review, while I set the direction and review the output."
 - Most recent work in SaaS, open to other kinds of projects, especially where AI can be put to practical use
-- Most implementation, testing and code review moved to AI agents (GitHub Copilot, Claude, custom skills), while Marko sets the direction and reviews the output
 - Remote, based in Bangkok (UTC+7), flexible hours to overlap with teams in Europe and the US
 - Languages: English (professional), Croatian (native), Thai (learning)
 
